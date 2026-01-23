@@ -303,6 +303,8 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | [Let’s Call It a Day — Virtual SCADA Hacking with GRFICSv2 Part 1  ](https://medium.com/@kelvin.w/lets-call-it-a-day-virtual-scada-hacking-with-grficsv2-part-1-4c0dd257724e) | A tutorial on how to exploit built-in ICS functionality to shut down a virtual plant simulator |
 | [Going Out With a Bang — Virtual SCADA Hacking with GRFICSv2 Part 2 ](https://systemweakness.com/going-out-with-a-bang-virtual-scada-hacking-with-grficsv2-part-2-3db8a03c45ec) | Well, it's the 2nd part of the article below |
 | [Fortiphyd Logic - YouTube](https://www.youtube.com/channel/UCt8y1lf8UBoZipoLj0a8pVA) | A gold mine of a youtube channel about built solutions for security and operations in IT and OT |  
+| [Mike Holcomb – UtilSec (YouTube)](https://www.youtube.com/@utilsec) | Content on OT/ICS concepts primarily delivered through presentations and knowledge sharing. | 
+| [Mike Holcomb – LinkedIn](https://www.linkedin.com/in/mikeholcomb/) | Shares OT/ICS security knowledge,resources and industry insights related to critical infrastructure security. |
 | [ControlThings.io - Tools](https://www.controlthings.io/tools) | A collection of tools for OT/ICS pentesting made by ControlThings |
 | [Bypassing Authentication in Schneider Electric PLCs (M340/M580)](https://medium.com/tenable-techblog/examining-crypto-and-bypassing-authentication-in-schneider-electric-plcs-m340-m580-f37cf9f3ff34) | Examining Crypto and Bypassing Authentication in Schneider Electric PLCs (M340/M580) |
 | [Schneider eletric Exploit PoC](https://github.com/0xedh/schneider_plc_exploit/tree/main) | Modicon M580/M340 Safety Protection bypass and utils.|
