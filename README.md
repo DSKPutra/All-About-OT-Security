@@ -9,7 +9,7 @@ The purpose of this wiki is basically to cover a large sprectrum of Cybersecurit
 
 ## Information
 
-If you are here to search for resources and mass information on different protocols and concepts, I advise you to go directly to the sections [ICS ressource collection](#ics_ressource_collections), [ICS Lab Setup And Hacking Tutorial](#ics_lab_setup_and_hacking_tutorial), and [ICS news outlet](#ics_news_outlet).
+If you are here to search for resources and mass information on different protocols and concepts, I advise you to go directly to the sections [ICS ressource collection](#ics-ressource-collections), [ICS Lab Setup And Hacking Tutorial](#ics-lab-setup-and-hacking-tutorial), and [ICS news outlet](#ics-news-outlet).
 
 The rest is just a compilation of my own research. If you are interested, an HTML bookmark file, usable on Firefox, is available.
 
@@ -24,7 +24,7 @@ The rest is just a compilation of my own research. If you are interested, an HTM
       - [ICS CERT](#ics-cert)
   - [ICS OSINT](#ics-osint)
     - [public ip browser](#public-ip-browser)
-    - [IP browser api automations tool](#ip-browser-api-automations-tool)
+    - [IP browser api automations tool](#ip-browser-api-automation-tool)
     - [ICS honeypot detection](#ics-honeypot-detection)
   - [ICS Ressource collections](#ics-ressource-collections)
   - [ICS Protocol , pcap and dataset](#ics-protocol-pcap-and-dataset)
@@ -71,7 +71,6 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | [Play Now with BOTS Partner Experiences: Dragos Splunk](https://www.splunk.com/en_us/blog/security/play-now-with-bots-partner-experiences-dragos1.html) | Helps you quickly prioritize, investigate, and respond to industrial threats which can also help compliance requirements across both IT and OT environments. |
 | [WRITE UP: Color Plant 1+2 (Misc) - FCSC2022](https://github.com/themaskott/fcsc_2022/tree/main/misc/color_plant) | (FR) A FCSC Challenge in 2022 about a web interface for monitoring the industrial system |
 | [Hack a Sat challenge](https://hackasat.com/) | A fun challenge that bridges the cybersecurity aficionados and space program lovers |
-| [Red Alert ICS CTF](https://forum.defcon.org/node/249872) | One of the ICS themed CTF of the DefCon conference|
 | [Biero el corridor brutal tank challenge](https://github.com/biero-el-corridor/Talk_Workshop_and_Chall_creation/tree/main/Challenge/Brutal_Tank) | Challenge created for cyberdefender , you can play it localy via this repository |
 | [Hackropol ICS related challenge](https://hackropole.fr/fr/industrial-protocol/) | Hackropole and the FCSC database, here are all the challenges related to the industrial control system that the FCSC has proposed since its creation.|
 | [Ace Responder ICS challenge: under pressure](https://www.aceresponder.com/challenge/under-pressure) |Ace Responder is a blue team training platform, this is their OCS related DFIR challenge.|
@@ -87,13 +86,11 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 
 | Title | Description |
 | ----- | ----------- |
-| [Dragos 2018 repport](https://www.dragos.com/wp-content/uploads/Industrial-Control-Threat-Intelligence-Whitepaper.pdf)|Dragos is a ICS CTI compagnie , every year theyr make a repport, this is for the year 2023|
 | [Dragos 2023 repport](https://sekuro.io/wp-content/uploads/2024/05/OT-Cybersecurity-The-2023-Year-In-Review.pdf)|Dragos is a ICS CTI compagnie , every year theyr make a repport, this is for the year 2023|
 | [Dragos 2024 repport](https://hub.dragos.com/hubfs/312-Year-in-Review/2025/Dragos-2025-OT-Cybersecurity-Report-A-Year-in-Review.pdf?hsLang=en)|Dragos is a ICS CTI compagnie , every year theyr make a repport, this is for the year 2024 |
 | [Claroty IOControl repport](https://claroty.com/team82/research/inside-a-new-ot-iot-cyber-weapon-iocontrol)| claroty analyse of IOcontrol mallware|
 | [Mandiant sandworm article](https://cloud.google.com/blog/topics/threat-intelligence/sandworm-disrupts-power-ukraine-operational-technology/?hl=en)| Sandworm Disrupts Power in Ukraine Using a Novel Attack Against Operational Technology |
 | [CISA Report CCP APT TTP's on ICS](https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-144a)|People's Republic of China State-Sponsored Cyber Actor Living off the Land to Evade Detection|
-|[ICS threath inteligence manual](https://www.dragos.com/wp-content/uploads/Industrial-Control-Threat-Intelligence-Whitepaper.pdf)|Industrial Control Threat Intelligence |
 | [waterfall security 2025 OT Cyber Security Threat Report](https://waterfall-security.com/wp-content/uploads/2025/03/2025-OT-Cyber-Security-Threat-Report.pdf) | waterfall security 2025 OT Cyber Security Threat Report |
 | [Mandiant sandworm report ](https://cloud.google.com/blog/topics/threat-intelligence/sandworm-disrupts-power-ukraine-operational-technology/?hl=en) | Sandworm Disrupts Power in Ukraine Using a Novel Attack Against Operational Technology |
 | [IOC/TTP on China-nexus campain](https://otx.alienvault.com/pulse/6825846637a467872cdf202b) |IOC&TTP - China-Nexus Nation State Actors Exploit SAP NetWeaver|
@@ -108,7 +105,7 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | [CERT Siemens](https://new.siemens.com/global/en/products/services/cert.html) | Siemens ProductCERT and Siemens CERT |
 | [CERT ABB Group](https://global.abb/group/en/technology/cyber-security/alerts-and-notifications) | ABB CERT and alert services |     
 | [CERT Schneider](https://www.se.com/ww/en/work/support/cybersecurity/security-notifications.jsp) | Cybersecurity support portal of Schneider CERT |     
-| [Dragos CVE disclosure](https://www.dragos.com/advisories/) | Dragos CVE Discosure  |
+| [Dragos CVE disclosure](https://www.dragos.com/community/advisories) | Dragos CVE Discosure  |
 
 
 
@@ -121,7 +118,6 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | [Hunto IP browser](https://hunter.how/) | Chinese Shodan-like IP browser |
 | [FOFA IP brower](https://en.fofa.info/) | Little browser of Shodan|
 | [Shodan](https://www.shodan.io/) | Best search engine for IoT I guess |
-| [Zoomeye](https://www.zoomeye.org/) | Best IP search engine on the east side of the world |
 | [Censys](https://search.censys.io/) | Yet Another Shodan browser-like |
 | [Onyphe](https://www.onyphe.io/) | French shodan like , that is really interesting|
 | [quanxin](https://hunter.qianxin.com/) |Chniese IP Browser |
@@ -159,7 +155,6 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | [MITRE ICS matrix](https://attack.mitre.org/matrices/ics/) | TTP MITRE matrix schemes for ICS |
 | [Orange-Cyberdefense/awesome-industrial-protocols](https://github.com/Orange-Cyberdefense/awesome-industrial-protocols) | Compilation of industrial network protocols resources focusing on offensive security |
 | [Github star ressource list on ICS](https://github.com/stars/berensn/lists/iot-ics) | Github ressource list of star from berensn | 
-| [MrM8BRH GitHub user resource list](https://github.com/MrM8BRH/CRLJ/blob/main/Red%20Team%20%26%20Penetration%20Testing/ICS%20%26%20SCADA.md) | A smaller version of this github, but not made by myself |
 | [Biero OT/ICS Resource list](https://www.youtube.com/watch?v=dQw4w9WgXcQ&ab_channel=RickAstley) | Refresh button, but I had to put it there at some point. |
 | [Industrial Automation Abbreviation  Acronyms – PLC Tutorial Point](https://www.plctutorialpoint.com/industrial-automation-abbreviation-acronyms/) | Wiki of abbreviations - good if, like myself, you hate acronyms because it goes messy if you're versatile |
 | [Major PLC manufacturers and PLC Software’s List – PLC Tutorial Point](https://www.plctutorialpoint.com/major-plc-manufacturers-and-plc-softwares-list/) | List of the major PLC manufacturers & softwares |
@@ -202,8 +197,6 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | Title | Description |
 | ----- | ----------- |
 | [OPC UA DARASET](https://paperswithcode.com/dataset/dataset-to-easing-the-conscience-with-opc-ua) | Dataset to "Easing the Conscience with OPC UA: An Internet-Wide Study on Insecure Deployments"  |
-| [Electra dataset, aggregations of multiple big PCAP](http://perception.inf.um.es/ICS-datasets/) | Anomaly detection ICS dataset from Electra dataset |      
-| [OPC UA DATASET](https://digi2-feup.github.io/OPCUADataset/) |The OPC UA CSV source file can be downloaded here. You can also find it in the IEEE DataPort.The generation of the dataset containing OPC UA traffic was possible due to the setup and execution of a laboratory CPPS testbed. This CPPS uses OPC UA standard for horizontal and vertical communications. Regarding the CPPS testbed setup, it consists on seven nodes in the network, as represented in the next Figure. |
 
 ---
 # ICS Security paper and conference
@@ -213,12 +206,11 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | [The Spear To Break The Security Wall Of S7CommPlus](https://www.blackhat.com/docs/eu-17/materials/eu-17-Lei-The-Spear-To-Break%20-The-Security-Wall-Of-S7CommPlus-wp.pdf) | Exploit Explanation of S7CommPlus and some security measures to counter it |
 | [Europe's 2022 Energy Sector: the Cyber Threats landscape - Citalid](https://citalid.com/europes-2022-energy-sector-the-cyber-threats-landscape/) | Cyber threat Landscape of 2022 for the Energy Sector |
 | [SANS ICS Security - Control Systems Are a Target.pdf](https://sansorg.egnyte.com/dl/eQu4hT5fCW) | 3-slide presentation of SANS on ICS/SCADA Security. Pretty cool for education. |
-| [Principles of Information Security, 5th ed. - Principles of Information Security (PDFDrive)](http://www.mim.ac.mw/books/Principles%20of%20Information%20Security%20(%20PDFDrive%20).pdf) | [Down for the moment - Use to be a bible of Cybersec] |
 | [Industrial Control System Security - Top 10 Threats and Countermeasures 2016](https://www.hannovermesse.de/apollo/hannover_messe_2021/obs/Binary/A1087894/Top-10-ICS-Threats_and_Countermeasures.pdf) | BSI publication on OWASP Top 10 like but for ICS Security (2019) |
-| [CCE-Phase-1-4-Reference-Document.pdf](https://inl.gov/wp-content/uploads/2021/01/CCE-Phase-1-4-Reference-Document.pdf) | [Down for the moment] |
+| [CCE-Phase-1-4-Reference-Document.pdf](https://inl.gov/content/uploads/2023/07/CCE-Phase-1-4-Reference-Document.pdf) | Consequence-driven Cyber-informed Engineering (CCE) Phase 1-4 Reference Document |
 | [DEF CON 26 - Thiago Alves - Hacking PLCs and Causing Havoc on Critical Infrastructures - YouTube](https://www.youtube.com/watch?v=-KHel7SyXsU&ab_channel=DEFCONConference) | 40mn-conference on Hacking PLCs with OpenPLC |
 | [Reverse of a Schneider network protocol by Biero Llagas - Medium](https://medium.com/@biero-llagas/reverse-of-a-schneider-network-protocol-1e94980faa57) | A medium article on the UMAS schneider compliant protocol from a pretty cool dude |
-| [Grehack - Paper - Industrial Control Systems Dynamic Code Injection.pdf](https://grehack.fr/data/grehack2015/paper/Grehack%202015%20-%20Paper%20-%20Industrial%20Control%20Systems%20Dynamic%20Code%20Injection.pdf) | [Down for the moment - Used to be a write-up on a ICS chall] |
+| [Grehack - Paper - Industrial Control Systems Dynamic Code Injection.pdf](http://grehack.org/files/2015/Grehack%202015%20-%20Paper%20-%20Industrial%20Control%20Systems%20Dynamic%20Code%20Injection.pdf) | A write-up on dynamic code injection in a Siemens S7-300 PLC without shutting it down |
 | [AMNESIA:33 How TCP/IP Stacks Breed Critical Vulnerabilities in IoT, OT and IT Devices](https://www.forescout.com/resources/amnesia33-how-tcp-ip-stacks-breed-critical-vulnerabilities-in-iot-ot-and-it-devices/) | AMNESIA is a study of the Project Memoria on the results of the security analysis of seven open source TCP/IP stacks and a bundle of 33 vulnerabilities used on major IoT, OT and IT device vendors |
 | [VIRTUAL PLC PLATFORM FOR SECURITY AND FORENSICS OF INDUSTRIAL CONTROL SYSTEMS](https://scholarscompass.vcu.edu/cgi/viewcontent.cgi?article=8604&context=etd) | 2023 research paper on virtual PLC platform for security and forensics of industrial control systems |
 | [Towards High-Interaction Virtual ICS Honeypots-in-a-Box](https://tippenhauer.de/publication/antonioli-16-towards/antonioli-16-towards.pdf) | Research Paper on the design of virtual, high-interaction and server-based ICS honeypot and the deployment of a realistic, cost-effectibe and maintainable ICS honeypots. |
@@ -231,7 +223,6 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | [Compromising Industrial Processes using Web-Based Programmable Logic Controller Malware](https://www.ndss-symposium.org/wp-content/uploads/2024-49-paper.pdf) | 2024 Research Paper on how to compromise industrial processes using Web-based PLC Malware |
 | [CWE Industrial Control System and Operational Technology Special Interest Group](https://github.com/CWE-CAPEC/ICS-OT_SIG) | While IT has an extant body of work related to identifying and classifying security weaknesses, IT and ICS/OT are different, and existing IT classifications are not always useful in describing and managing security weaknesses in ICS/OT systems. Addressing this gap will help all stakeholders communicate more efficiently and effectively and promote a unity of effort in identifying and mitigating ICS/OT security weaknesses, especially in critical infrastructure. |
 | [Unpacking the Blackjack Group's Fuxnet Malware](https://claroty.com/team82/research/unpacking-the-blackjack-groups-fuxnet-malware) | Unpacking the Blackjack Group's Fuxnet Malware Ukrenian state sponsor attacking russian PLC|
-| [bsides-ics-ot-tampa](https://www.blackhillsinfosec.com/event/bsides-ics-ot-tampa/) |Bside conference specialised in ICS/OT security|
 | [Read description](https://homeland.house.gov/wp-content/uploads/2024/02/2024-02-06-CIP-HRG-Testimony.pdf) |securing operational technology:a deep dive into the water sectorhearingbefore thesubcommittee on cybersecurity and infrastructure protectionone hundred eighteenth congress|
 | [From Pass-the-Hash to Code Execution on Schneider Electric M340 PLCs](https://i.blackhat.com/EU-24/Presentations/EU-24-Zaltzman-From-Pass-the-Hash-to-Code-Execution-wp.pdf) |Black hat 2024: From Pass-the-Hash to Code Execution on Schneider Electric M340 PLCs|
 | [Exploring URGENT/11 Vulnerabilitie]() | Exploring and Exploiting Programmable Logic    Controllers with URGENT/11 Vulnerabilitie |
@@ -245,7 +236,6 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | Title | Description |
 | ----- | ----------- |
 | [FUXA](https://github.com/frangoteam/FUXA) | Web-based Process Visualization (SCADA/HMI/Dashboard) software |
-| [ScadaBR - Portuguese](http://www.scadabr.com.br/) | SCADA system with applications in Process Control and Automation (opensource) (portuguese version) |
 | [ScadaBR - French](https://www.automation-sense.com/blog/automatisme/le-logiciel-de-supervision-scada-open-source-scadabr.html) | SCADA system with applications in Process Control and Automation (opensource) (french version) | 
 | [ScadaBR - English](https://sourceforge.net/p/scadabr/wiki/Manual%20ScadaBR%20English%200%20Summary/) | SCADA system with applications in Process Control and Automation (opensource) (english version) | 
 | [ICSpector](https://github.com/microsoft/ics-forensics-tools) | Microsoft's ICS Forensics Framework for analyzing PLC metadata and project files. Useful for incident response and forensic investigations. |
@@ -299,7 +289,6 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 
 | Title | Description |
 | ----- | ----------- |
-| [PLC Hacking (Pt. 1)  Redfox Security](https://redfoxsec.com/blog/plc-hacking-part-1/) | [Down for the moment] A tutorial on PLC hacking |   
 | [Let’s Call It a Day — Virtual SCADA Hacking with GRFICSv2 Part 1  ](https://medium.com/@kelvin.w/lets-call-it-a-day-virtual-scada-hacking-with-grficsv2-part-1-4c0dd257724e) | A tutorial on how to exploit built-in ICS functionality to shut down a virtual plant simulator |
 | [Going Out With a Bang — Virtual SCADA Hacking with GRFICSv2 Part 2 ](https://systemweakness.com/going-out-with-a-bang-virtual-scada-hacking-with-grficsv2-part-2-3db8a03c45ec) | Well, it's the 2nd part of the article below |
 | [Fortiphyd Logic - YouTube](https://www.youtube.com/channel/UCt8y1lf8UBoZipoLj0a8pVA) | A gold mine of a youtube channel about built solutions for security and operations in IT and OT |  
@@ -330,7 +319,6 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | [FBI Internet Crime Complaint Center (IC3)](https://www.ic3.gov/Home/IndustryAlerts) | Everything's in the title |
 | [Centralised podcast themed ICS](https://www.listennotes.com/playlists/beerisac-otics-security-podcast-playlist-j-G0QwC8Zsu/episodes/) | A list of ICS themed podcast |
 | [Industrial Cyber news outlet](https://industrialcyber.co/) | Centralised info about vendor news and other articles on ICS and OT |
-| [ICS and OT related conferences](https://sectube.tv/categories/ics-and-ot) |ICS and OT related conferences|
 
 ## ICS news article
 
@@ -341,7 +329,7 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | [Siemens simatic exploit article](https://securityaffairs.com/93939/ics-scada/siemens-simatic-flaw.html) | Experts found undocumented access feature in Siemens SIMATIC PLCs  |
 | [Sandworm Disrupts Power in Ukraine Using a Novel Attack Against Operational Technology](https://www.mandiant.com/resources/blog/sandworm-disrupts-power-ukraine-operational-technology) | A 09-2023 article by Mandiant about the Sandworm disrupt power in Ukraine. Threat Intelligence is great, Mandiant does it better. |
 | [Russian RE Modicon PLC](https://habr.com/ru/articles/752178/) | Some Russian who reverse-engineered the Modicon PLC from Schneider  |
-| [Assessing the BACnet Control System Vulnerability - Dragos](https://www.dragos.com/blog/industry-news/assessing-the-bacnet-control-system-vulnerability/) | A 3mn-read article by Dragos on how to assess the BACnet Control System Vulnerability |
+| [Assessing the BACnet Control System Vulnerability - Dragos](https://www.dragos.com/blog/assessing-the-bacnet-control-system-vulnerability) | A 3mn-read article by Dragos on how to assess the BACnet Control System Vulnerability |
 | [Article about offensive onsint on OT equipement](https://www.offensiveosint.io/offensive-osint-s01e03-intelligence-gathering-on-critical-infrastructure-in-southeast-asia/) | Offensive OSINT s01e04 - Intelligence gathering on critical infrastructure in Southeast Asia |
 | [Nozomi Hour  november 2023](https://www.nozominetworks.com/resources/nozomi-hour-the-latest-ot-iot-security-insights?utm_content=278710155&utm_medium=social&utm_source=linkedin&hss_channel=lcp-5093151) | Nozomi Hour is usually a 40mn video of the Threat Landscape, posted each semester. Feel free to update yourselves with these links, it's a great source of info for your cyberwatch. |
 | [OT Hunt: Finding ICS/OT with ZoomEye](https://alhasawi.medium.com/ot-hunt-finding-ics-ot-with-zoomeye-2fdb303b7f01) | Article on ZoomEye and how to use it. It's not that incredible article but it can help |
@@ -353,7 +341,6 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | Title | Description |
 | ----- | ----------- |
 | [ISC security monitoring from Packt (second edition)](http://cdn.ttgtmedia.com/rms/editorial/bookshelf-industrialcybersecurity-excerpt.pdf) | ICS security from Packt written by Pascal Ackerman, second edition   |  
-| [ICS field book](https://www.techdata.com/techsolutions/security/files/Navigating_Industrial_Cybersecurity_A_Field_Guide.pdf) | Basic but useful stuff on Industrial Security |
 | [Industrial Network Security : Securing critical infrastructure network](https://drive.google.com/file/d/1LHpUdxqGotrotCHPg-6fzJfHHJC6jG25/view) | The best book you can find yet (from personal experience) |        
 | [SCADA for Relay Technicians](https://na.eventscloud.com/file_uploads/ea71f859feae020526fd797b0195b9eb_SCADAforRelayTechs-SlidesNotes-HRS2019.pdf) | 2019 book for SCADA beginners |
 | [Cybersécurité des systèmes industriels par Jean-Marie Flaus ](https://www.amazon.fr/Cybers%C3%A9curit%C3%A9-syst%C3%A8mes-industriels-Jean-Marie-Flaus/dp/1784055344) | French book on the ICS system |
@@ -365,7 +352,6 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 
 | Title | Description |
 | ----- | ----------- |
-| [International PLC Forum](https://plcforum.uz.ua/)  | International PLC Forum |
 
 ---
 # Hardware
@@ -391,7 +377,6 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | Title | Description |
 | ----- | ----------- |
 | [Datasheet Database: alldatasheet](https://www.alldatasheet.com/) | Everything's in the title | 
-| [Datasheet Database: datasheetcatalog](https://www.datasheetcatalog.com/) | DatasheetCatalog.com is free an online datasheet source for electronic components and semiconductors from multiple constructors |
 | [Datasheet Database: datasheets](https://www.datasheets.com/) | Datasheets on electronic components |
 
 ## Integrated compoment info browser
@@ -411,7 +396,6 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | [ICS Training Calendar  CISA](https://www.cisa.gov/ics-training-calendar) | Basically the training calendar of the CISA |
 | [ICS 301v Review · Aaron Hoffmann](https://aaron-hoffmann.com/posts/ics-301v-review/) | A free online course on ICS 301v made by Aaron Hoffmann |    
 | [HOME  Dean Parsons](https://www.icsdefenseforce.com/) | The home page of Dean Parsons, a major ICS expert, instructor & defender |
-| [Assessing and exploiting control systems IIOT](https://downturk.net/2825155-scada-pentesting-brucon.html) | Free e-learning tutorial on SCADA security |
 | [Global Industrial Cyber Security Professional (GICSP)](https://www.credly.com/badges/252931d5-7467-40df-bba9-e4aa857b0c50/linked_in?t=s69v1d) | GICSP home page for this certification |
 | [ICS Cyber conference](https://www.icscybersecurityconference.com/) | Some conference for ICS |
 | [ISA secure certifications program](https://isasecure.org/) | The ISASecure program delivers OT cybersecurity certifications. |
@@ -432,8 +416,8 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | Title | Description |
 | ----- | ----------- |
 | [IRG on Water sector](https://www.ic3.gov/Media/News/2024/240118-2.pdf)| Incident Response Guide Water and Wastewater Sector |
-| [IACS System Testing and Assessment Rating Score Calculator](https://iacs-star-calculator.com/iacs_star_calculator.html) | A method on how to assess and rate a vulnerability |
-| [(Risk Management) EBIOS RM Method](https://cyber.gouv.fr/sites/default/files/2018/10/guide-methode-ebios-risk-manager.pdf) | The french way of assess the risk, with its 2018 version. You like it ? It's french. |
+| [IACS System Testing and Assessment Rating Score Calculator](https://iacs-star-calculator.com/html/iacs_star_calculator.html) | A method on how to assess and rate a vulnerability |
+| [(Risk Management) EBIOS RM Method](https://messervices.cyber.gouv.fr/documents-guides/anssi-guide-ebios_risk_manager-en-v1.0.pdf) | The french way of assess the risk, ANSSI's EBIOS Risk Manager guide. You like it ? It's french. |
 
 ## ICS Requirement guide
 
@@ -448,7 +432,7 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | ----- | ----------- |
 | [NIS directive in eatch EU country](https://digital-strategy.ec.europa.eu/en/policies/nis-directive-france) | specifications and informations about implementations of the NIS directiv in eatch EU country|
 | [The NIST Cybersecurity Framework (CSF) 2.0](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf) | The NIST Cybersecurity Framework (CSF) 2.0 provides guidance to industry, government agencies, and other organizations to manage cybersecurity risks. It offers a taxonomy of high- level cybersecurity outcomes that can be used by any organization — regardless of its size, sector, or maturity — to better understand, assess, prioritize, and communicate its cybersecurity efforts. |
-| [ (UK)  Control Of Major Accident Hazards Regulations 2015 (COMAH)](https://www.hse.gov.uk/comah/background/comah15.htm) | Everything's in the title |
+| [ (UK)  Control Of Major Accident Hazards Regulations 2015 (COMAH)](https://www.hse.gov.uk/comah/comah15.htm) | Everything's in the title |
 | [CISA on CIRCIA](https://www.cisa.gov/topics/cyber-threats-and-advisories/information-sharing/cyber-incident-reporting-critical-infrastructure-act-2022-circia) | In March 2022, President Biden signed into law the Cyber Incident Reporting for Critical Infrastructure Act of 2022 (CIRCIA). Enactment of CIRCIA marked an important milestone in improving America’s cybersecurity by, among other things, requiring the Cybersecurity and Infrastructure Security Agency (CISA) to develop and implement regulations requiring covered entities to report covered cyber incidents and ransomware payments to CISA. |
 
 ---
@@ -468,7 +452,7 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 
 | Title | Description |
 | ----- | ----------- |
-| [STORMSHIELD-SNi40-Datasheet ](https://www.stormshield-utm.eu/wp-content/uploads/2018/02/STORMSHIELD-SNi40-Datasheet.pdf?_sm_pdc=1&_sm_rid=P2N0B3JRtHtVPS50K3BjVdtssQbMLWB37kPS34r) | Stormshield monitoring & security solution for industries |
+| [STORMSHIELD-SNi40-Datasheet ](https://www.stormshield.com/wp-content/uploads/SNS-EN-SNi40-Datasheet-201605.pdf) | Stormshield monitoring & security solution for industries |
 | [Checkpoint 1570R-rugged-security-gateway-datasheet ](https://www.checkpoint.com/downloads/products/1570R-rugged-security-gateway-datasheet.pdf) | The Check Point NGFW description sheet | 
 | [Nozomie Saas tours ](https://www.nozominetworks.com/product-tours/asset-inventory) | Tour of the security platform of nozomie|
 
@@ -478,7 +462,6 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | ----- | ----------- |
 | [Nozomi Network Solutions](https://www.nozominetworks.com/solutions/threat-detection-and-response) | The home page of Nozomi's Threat Detection & Response for Critical Infrastructure & Industrial Security Teams |
 | [SIGASEC](https://sigasec.com/) | A collection of monitoring solutions for OT network |
-| [Leroy Automation](https://www.leroy-automation.com/gammes/range_tes/) | French PLC manufacturer|
 | [waterfall security](https://waterfall-security.com/) ||
 | [Owlcyberdefence](https://owlcyberdefense.com/) |data diode provider|
 | [Custocy](https://www.custocy.ai/) | they do OT stuff |
