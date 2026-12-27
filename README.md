@@ -487,3 +487,13 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 # Many thanks to our contributors
 
 [Biero](https://github.com/biero-el-corridor), [Winter-lab](https://github.com/Winter-lab/), [RedBlue232](https://github.com/RedBlue232), [HashBadG](https://github.com/HashBadG/), [summoningshells](https://github.com/summoningshells).
+
+---
+
+## Related Collection
+
+Also learning blockchain security? See
+[**All About Web3 Security**](https://github.com/DSKPutra/All-About-Web3-Security) —
+an open collection of Web3 CTFs, smart-contract vulnerability mind maps, auditor
+roadmap, bug-bounty platforms, and audit-report archives. If it helps you, a star
+there helps other learners find it.
