@@ -1,4 +1,13 @@
-# All About Operational Technology (OT)
+# All About OT/ICS Security ![awesome](https://awesome.re/badge.svg)
+
+**Curated OT/ICS cybersecurity resources** — ICS challenges, CERT/CTI, OSINT, protocols, pcaps & datasets, firmware/PLC tools, lab setups, training, and law/regulation references for industrial security practitioners.
+
+Maintained by **Dea Saka Kurnia Putra** ([@DSKPutra](https://github.com/DSKPutra)) · [PutraTalks](https://putratalks.vercel.app) · [MuseSkill.id](https://museskill.id)
+
+> ⭐ If this collection helps your OT/ICS security work, consider starring the repo and following [@DSKPutra](https://github.com/DSKPutra) so other practitioners can find it too.
+
+---
+
 
 Welcome to our collaborative OT/ICS Resource List Repository. This space is dedicated to assembling a wide range of resources that cover everything from foundational learning materials to sophisticated tools and datasets for those involved in Operational Technology and Industrial Control Systems cybersecurity. By pooling knowledge from various sources, we aim to foster a learning and working environment that encourages sharing and growth. Each entry in this repository has been selected for its relevance and utility in addressing the unique challenges of OT cybersecurity. We invite you to explore, contribute, and help us keep this resource vibrant and current for the global cybersecurity community.
 
