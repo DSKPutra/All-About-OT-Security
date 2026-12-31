@@ -1,0 +1,11 @@
+/* TEAM */
+Maintainer: Dea Saka Kurnia Putra
+GitHub: https://github.com/DSKPutra
+Repository: https://github.com/DSKPutra/All-About-OT-Security
+
+/* THANKS */
+Contributors and reviewers who report issues with primary sources.
+
+/* SITE */
+Standards: HTML, CSS, JavaScript
+Language: Indonesian, English
