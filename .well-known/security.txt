@@ -1,0 +1,5 @@
+Contact: https://github.com/DSKPutra/All-About-OT-Security/security/advisories/new
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: id, en
+Canonical: https://github.com/DSKPutra/All-About-OT-Security/blob/main/.well-known/security.txt
+Policy: https://github.com/DSKPutra/All-About-OT-Security/blob/main/SECURITY.md
